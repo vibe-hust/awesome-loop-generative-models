@@ -138,6 +138,7 @@ Research papers, model reports, and supporting references for looping in generat
 - [Looped Latent Attention: Cross-Loop KV Compression for Looped Transformers](<https://arxiv.org/abs/2607.15456>) — Training and execution
 - [Looped Transformers with Layer Normalization Provably Learn the Power Method](<https://arxiv.org/abs/2606.00605>) — Foundations and related models
 - [Looped World Models](<https://arxiv.org/abs/2606.18208>) — Temporal memory
+- [LoopFill: Pipelined Multi-Token Speculative Decoding for Looped Transformers](<https://arxiv.org/abs/2611.19649>) — Recurrent depth
 - [LoopFormer: Elastic-Depth Looped Transformers for Latent Reasoning via Shortcut Modulation](<https://arxiv.org/abs/2602.11451>) — Recurrent depth
 - [Looping Back to Move Forward: Recursive Transformers for Efficient and Flexible Large Multimodal Models](<https://arxiv.org/abs/2602.09080>) — Recurrent depth
 - [Looping Beyond Twice: A Scalable Recipe for Looped Mixture-of-Experts](<https://arxiv.org/abs/2610.01153>) — Recurrent depth

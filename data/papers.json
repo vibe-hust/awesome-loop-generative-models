@@ -1485,6 +1485,23 @@
     "grouping": "survey-reading-context"
   },
   {
+    "id": "arxiv:2611.19649",
+    "title": "LoopFill: Pipelined Multi-Token Speculative Decoding for Looped Transformers",
+    "authors": [
+      "Zhu, Siqi",
+      "Huang, Suozhi",
+      "Zhao, Yi",
+      "You, Jiaxuan"
+    ],
+    "year": 2026,
+    "published": "2026-11-14",
+    "url": "https://arxiv.org/abs/2611.19649",
+    "family": "Recurrent depth",
+    "curation": "automatic",
+    "screen": "keyword-screen",
+    "added_on": "2026-11-30"
+  },
+  {
     "id": "arxiv:2602.11451",
     "title": "LoopFormer: Elastic-Depth Looped Transformers for Latent Reasoning via Shortcut Modulation",
     "year": 2026,
