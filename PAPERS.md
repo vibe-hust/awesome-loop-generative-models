@@ -132,22 +132,26 @@ Research papers, model reports, and supporting references for looping in generat
 - [Loop, Think, \\& Generalize: Implicit Reasoning in Recurrent-Depth Transformers](<https://arxiv.org/abs/2604.07822>) — Recurrent depth
 - [Loopback Transformer: Towards a Unified View of Residual Looped Transformers](<https://arxiv.org/abs/2611.07226>) — Recurrent depth
 - [LoopCD: Loop-wise Contrastive Decoding for Improving Reasoning in Looped Language Models](<https://arxiv.org/abs/2609.24196>) — Training and execution
+- [LoopDAS: Delta-Guided Activation Sparsity for Efficient Inference in Looped Language Models](<https://arxiv.org/abs/2612.15005>) — Recurrent depth
 - [LoopDVR: Looped Transformer for Efficient Dense Visual Recognition](<https://arxiv.org/abs/2611.32067>) — Recurrent depth
 - [Looped Diffusion Language Models](<https://arxiv.org/abs/2605.26106>) — Recurrent depth
 - [Looped Diffusion Transformer](<https://arxiv.org/abs/2609.40305>) — Recurrent depth
 - [Looped Latent Attention: Cross-Loop KV Compression for Looped Transformers](<https://arxiv.org/abs/2607.15456>) — Training and execution
+- [Looped Transformers as Optimizers](<https://arxiv.org/abs/2609.37379>) — Recurrent depth
 - [Looped Transformers with Layer Normalization Provably Learn the Power Method](<https://arxiv.org/abs/2606.00605>) — Foundations and related models
 - [Looped World Models](<https://arxiv.org/abs/2606.18208>) — Temporal memory
 - [LoopFill: Pipelined Multi-Token Speculative Decoding for Looped Transformers](<https://arxiv.org/abs/2611.19649>) — Recurrent depth
 - [LoopFormer: Elastic-Depth Looped Transformers for Latent Reasoning via Shortcut Modulation](<https://arxiv.org/abs/2602.11451>) — Recurrent depth
 - [Looping Back to Move Forward: Recursive Transformers for Efficient and Flexible Large Multimodal Models](<https://arxiv.org/abs/2602.09080>) — Recurrent depth
 - [Looping Beyond Twice: A Scalable Recipe for Looped Mixture-of-Experts](<https://arxiv.org/abs/2610.01153>) — Recurrent depth
+- [LoopMax: Aggressive Speculative Decoding for Looped Transformers](<https://arxiv.org/abs/2612.11533>) — Recurrent depth
 - [LoopMoE: Unifying Iterative Computation with Mixture-of-Experts for Language Modeling](<https://arxiv.org/abs/2606.04438>) — Recurrent depth
 - [LoopREG: Representation Supervision Enables Test-Time Recurrent Depth in Diffusion Transformers](<https://arxiv.org/abs/2610.17877>) — Recurrent depth
 - [LoopRPT: Reinforcement Pre-Training for Looped Language Models](<https://arxiv.org/abs/2603.19714>) — Training and execution
 - [LoOPSD: On-Policy Self-Distillation with Looped Teachers](<https://arxiv.org/abs/2610.18162>) — Recurrent depth
 - [LoopSpec: Pipelined Self-Speculative Decoding for Looped Transformers](<https://arxiv.org/abs/2609.17184>) — Training and execution
 - [LoopUS: Recasting Pretrained LLMs into Looped Latent Refinement Models](<https://arxiv.org/abs/2605.11011>) — Recurrent depth
+- [LoopViM: Looped Visual Memory Transformer](<https://arxiv.org/abs/2612.11715>) — Recurrent depth
 - [LoopViT: Scaling Visual ARC with Looped Transformers](<https://arxiv.org/abs/2602.02156>) — Recurrent depth
 - [LoopVL: Recurrent Visual Intelligence](<https://arxiv.org/abs/2609.38426>) — Recurrent depth
 - [LT2: Linear-Time Looped Transformers](<https://arxiv.org/abs/2605.20670>) — Recurrent depth
@@ -166,6 +170,8 @@ Research papers, model reports, and supporting references for looping in generat
 - [Meta-Harness: End-to-End Optimization of Model Harnesses](<https://arxiv.org/abs/2603.28052>) — Agent feedback
 - [MilliVid: Hierarchical Latents for Long-Range Consistency in Video Generation](<https://arxiv.org/abs/2606.09056>) — Temporal memory
 - [MIND: Benchmarking Memory Consistency and Action Control in World Models](<https://arxiv.org/abs/2602.08025>) — Evaluation and interpretability
+- [MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design](<https://arxiv.org/abs/2612.15467>) — Recurrent depth
+- [Mixture of Looped Modalities](<https://arxiv.org/abs/2611.41582>) — Recurrent depth
 - [Modular TTT: Rethinking Test-Time Training as Composable Modules](<https://arxiv.org/abs/2608.07110>) — Temporal memory
 - [MosaicMem: Hybrid Spatial Memory for Controllable Video World Models](<https://arxiv.org/abs/2603.17117>) — Temporal memory
 - [Multi-Head Recurrent Memory Agents](<https://arxiv.org/abs/2607.01523>) — Temporal memory
@@ -218,6 +224,7 @@ Research papers, model reports, and supporting references for looping in generat
 - [Salt++: Context-Aligned Post-Training for Few-Step Streaming Multimodal Generation](<https://arxiv.org/abs/2609.36995>) — Training and execution
 - [SANA-WM: Efficient Minute-Scale World Modeling with Hybrid Linear Diffusion Transformer](<https://arxiv.org/abs/2605.15178>) — Temporal memory
 - [Scaling Laws for Looped Mixture of Experts](<https://arxiv.org/abs/2609.40316>) — Recurrent depth
+- [Scaling Looped Language Models: Regularization and Efficiency in Depth](<https://arxiv.org/abs/2612.13385>) — Recurrent depth
 - [Scaling to Tens of Thousands of Test-Time Iterations with Loop-Native Attention Residuals](<https://arxiv.org/abs/2610.11570>) — Recurrent depth
 - [Self Gradient Forcing: Native Long Video Extrapolation](<https://arxiv.org/abs/2607.20368>) — Training and execution
 - [Self-conditioned Flow Map Language Models via Fixed-point Flows](<https://arxiv.org/abs/2607.00714>) — Sample refinement
@@ -243,6 +250,7 @@ Research papers, model reports, and supporting references for looping in generat
 - [Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping](<https://arxiv.org/abs/2606.29983>) — Recurrent depth
 - [Step-resolved data attribution for looped transformers](<https://arxiv.org/abs/2602.10097>) — Training and execution
 - [Streaming Multi-Agent Autoregressive Diffusion Model with World State Registers](<https://arxiv.org/abs/2607.21594>) — Temporal memory
+- [Structure-from-Motion by Looping a Feedforward Transformer](<https://arxiv.org/abs/2612.10865>) — Recurrent depth
 - [Switching Linear Attention](<https://arxiv.org/abs/2609.39034>) — Temporal memory
 - [Teaching Video Generators to Remember: Eliciting Dynamic Memory for Out-of-Sight State Evolution](<https://arxiv.org/abs/2605.25333>) — Training and execution
 - [Temporal Backtracking Search for Test-time Generative Video Reasoning](<https://arxiv.org/abs/2606.13861>) — Agent feedback
@@ -261,6 +269,7 @@ Research papers, model reports, and supporting references for looping in generat
 - [UniCache: Task- and Type-Aware KV Cache Compression for Unified Multimodal Models](<https://arxiv.org/abs/2609.32831>) — Training and execution
 - [Universal YOCO for Efficient Depth Scaling](<https://arxiv.org/abs/2604.01220>) — Recurrent depth
 - [Unlocking Lossless Speedups in LLMs via Discrete Diffusion](<https://arxiv.org/abs/2609.04010>) — Training and execution
+- [Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals](<https://arxiv.org/abs/2611.31094>) — Recurrent depth
 - [V-Co: A Closer Look at Visual Representation Alignment via Co-Denoising](<https://arxiv.org/abs/2603.16792>) — Sample refinement
 - [V-RAE: Rethinking Video Latent Spaces for Generation](<https://arxiv.org/abs/2608.13556>) — Temporal memory
 - [Video DeltaNet: A Video-Native Hybrid Attention for Livestream Video Generation](<https://arxiv.org/abs/2609.20744>) — Temporal memory

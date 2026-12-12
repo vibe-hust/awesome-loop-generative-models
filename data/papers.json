@@ -1417,6 +1417,25 @@
     "grouping": "survey-reading-context"
   },
   {
+    "id": "arxiv:2612.15005",
+    "title": "LoopDAS: Delta-Guided Activation Sparsity for Efficient Inference in Looped Language Models",
+    "authors": [
+      "Ding, Zhaoxu",
+      "Hua, Yuan",
+      "Jian, Zhijie",
+      "Cheng, Ziyi",
+      "Zhang, Jilin",
+      "Chen, Hong"
+    ],
+    "year": 2026,
+    "published": "2026-12-09",
+    "url": "https://arxiv.org/abs/2612.15005",
+    "family": "Recurrent depth",
+    "curation": "automatic",
+    "screen": "keyword-screen",
+    "added_on": "2026-12-12"
+  },
+  {
     "id": "arxiv:2611.32067",
     "title": "LoopDVR: Looped Transformer for Efficient Dense Visual Recognition",
     "authors": [
@@ -1463,6 +1482,27 @@
     "curation": "survey-selected",
     "reading_group": "Training and execution",
     "grouping": "survey-reading-context"
+  },
+  {
+    "id": "arxiv:2609.37379",
+    "title": "Looped Transformers as Optimizers",
+    "authors": [
+      "Huang, Yulong",
+      "Jiang, Chen",
+      "Zhou, Zhanpeng",
+      "Zhang, Hongtao",
+      "Li, Tianyu",
+      "He, Tianyu",
+      "Zhang, Xiangyu",
+      "Cheng, Bojun"
+    ],
+    "year": 2026,
+    "published": "2026-09-29",
+    "url": "https://arxiv.org/abs/2609.37379",
+    "family": "Recurrent depth",
+    "curation": "automatic",
+    "screen": "keyword-screen",
+    "added_on": "2026-12-12"
   },
   {
     "id": "arxiv:2606.00605",
@@ -1532,6 +1572,22 @@
     "grouping": "survey-reading-context"
   },
   {
+    "id": "arxiv:2612.11533",
+    "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+    "authors": [
+      "Lu, Haiquan",
+      "Chen, Zigeng",
+      "Wang, Xinchao"
+    ],
+    "year": 2026,
+    "published": "2026-12-07",
+    "url": "https://arxiv.org/abs/2612.11533",
+    "family": "Recurrent depth",
+    "curation": "automatic",
+    "screen": "keyword-screen",
+    "added_on": "2026-12-12"
+  },
+  {
     "id": "arxiv:2606.04438",
     "title": "LoopMoE: Unifying Iterative Computation with Mixture-of-Experts for Language Modeling",
     "year": 2026,
@@ -1590,6 +1646,25 @@
     "curation": "survey-selected",
     "reading_group": "Recurrent depth",
     "grouping": "survey-reading-context"
+  },
+  {
+    "id": "arxiv:2612.11715",
+    "title": "LoopViM: Looped Visual Memory Transformer",
+    "authors": [
+      "Chen, Xingyu",
+      "Chen, Yue",
+      "Gao, Huachen",
+      "Ma, Baorui",
+      "Geiger, Andreas",
+      "Chen, Anpei"
+    ],
+    "year": 2026,
+    "published": "2026-12-07",
+    "url": "https://arxiv.org/abs/2612.11715",
+    "family": "Recurrent depth",
+    "curation": "automatic",
+    "screen": "keyword-screen",
+    "added_on": "2026-12-12"
   },
   {
     "id": "arxiv:2602.02156",
@@ -1780,6 +1855,44 @@
     "curation": "survey-selected",
     "reading_group": "Evaluation and interpretability",
     "grouping": "survey-reading-context"
+  },
+  {
+    "id": "arxiv:2612.15467",
+    "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+    "authors": [
+      "He, Yongjun",
+      "Han, Boran",
+      "Yu, Annan",
+      "Huang, Yu",
+      "Zhang, Xiyuan",
+      "Wang, Bernie",
+      "Zhang, Shuai"
+    ],
+    "year": 2026,
+    "published": "2026-12-09",
+    "url": "https://arxiv.org/abs/2612.15467",
+    "family": "Recurrent depth",
+    "curation": "automatic",
+    "screen": "keyword-screen",
+    "added_on": "2026-12-12"
+  },
+  {
+    "id": "arxiv:2611.41582",
+    "title": "Mixture of Looped Modalities",
+    "authors": [
+      "Curvo, Pedro M. P.",
+      "Derakhshani, Mohammad Mahdi",
+      "Burghouts, Gertjan J.",
+      "van de Meent, Jan-Willem",
+      "Snoek, Cees G. M."
+    ],
+    "year": 2026,
+    "published": "2026-11-30",
+    "url": "https://arxiv.org/abs/2611.41582",
+    "family": "Recurrent depth",
+    "curation": "automatic",
+    "screen": "keyword-screen",
+    "added_on": "2026-12-12"
   },
   {
     "id": "arxiv:2608.07110",
@@ -2321,6 +2434,26 @@
     "grouping": "survey-reading-context"
   },
   {
+    "id": "arxiv:2612.13385",
+    "title": "Scaling Looped Language Models: Regularization and Efficiency in Depth",
+    "authors": [
+      "Zeng, Boyi",
+      "Wei, Jianyu",
+      "Yang, Bo",
+      "Li, Zekang",
+      "Cao, Shijie",
+      "Lin, Zhouhan",
+      "Luo, Fuli"
+    ],
+    "year": 2026,
+    "published": "2026-12-08",
+    "url": "https://arxiv.org/abs/2612.13385",
+    "family": "Recurrent depth",
+    "curation": "automatic",
+    "screen": "keyword-screen",
+    "added_on": "2026-12-12"
+  },
+  {
     "id": "arxiv:2610.11570",
     "title": "Scaling to Tens of Thousands of Test-Time Iterations with Loop-Native Attention Residuals",
     "year": 2026,
@@ -2594,6 +2727,28 @@
     "grouping": "survey-reading-context"
   },
   {
+    "id": "arxiv:2612.10865",
+    "title": "Structure-from-Motion by Looping a Feedforward Transformer",
+    "authors": [
+      "Pan, Linfei",
+      "Bulò, Samuel Rota",
+      "Keetha, Nikhil",
+      "Zauss, Duncan",
+      "Zhang, Yuchen",
+      "Lopez-Antequera, Manuel",
+      "Hedman, Peter",
+      "Kontschieder, Peter",
+      "Schönberger, Johannes"
+    ],
+    "year": 2026,
+    "published": "2026-12-07",
+    "url": "https://arxiv.org/abs/2612.10865",
+    "family": "Recurrent depth",
+    "curation": "automatic",
+    "screen": "metadata-model-screen",
+    "added_on": "2026-12-12"
+  },
+  {
     "id": "arxiv:2609.39034",
     "title": "Switching Linear Attention",
     "year": 2026,
@@ -2772,6 +2927,30 @@
     "curation": "survey-selected",
     "reading_group": "Training and execution",
     "grouping": "survey-reading-context"
+  },
+  {
+    "id": "arxiv:2611.31094",
+    "title": "Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals",
+    "authors": [
+      "Zhao, Xuanlei",
+      "Xu, Hailun",
+      "Wang, Kai",
+      "Luo, Yang",
+      "Ren, Yingxuan",
+      "Zhu, Zirui",
+      "Lou, Yuxuan",
+      "Xu, Kun",
+      "Wang, Yan",
+      "Sarkar, Kanchan",
+      "You, Yang"
+    ],
+    "year": 2026,
+    "published": "2026-11-23",
+    "url": "https://arxiv.org/abs/2611.31094",
+    "family": "Recurrent depth",
+    "curation": "automatic",
+    "screen": "keyword-screen",
+    "added_on": "2026-12-12"
   },
   {
     "id": "arxiv:2603.16792",

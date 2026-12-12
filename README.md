@@ -18,11 +18,11 @@
 
 <!-- LOOP-BOT:STATS:START -->
 <p align="center">
-  <img alt="listed works: 490" src="https://img.shields.io/badge/listed%20works-490-157f79?style=flat-square">
+  <img alt="listed works: 499" src="https://img.shields.io/badge/listed%20works-499-157f79?style=flat-square">
   <img alt="feedback families: 5" src="https://img.shields.io/badge/feedback%20families-5-6557a8?style=flat-square">
 </p>
 
-**490 research papers, model reports, and supporting references**, organized around five feedback families and related topics.
+**499 research papers, model reports, and supporting references**, organized around five feedback families and related topics.
 <!-- LOOP-BOT:STATS:END -->
 
 ## Why loops?
@@ -116,16 +116,16 @@ years appear in the full reading list.
 <!-- LOOP-BOT:RECENT:START -->
 | Added | Paper | Reading topic |
 | :-- | :-- | :-- |
+| 2026-12-12 | [MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design](<https://arxiv.org/abs/2612.15467>) | Recurrent depth |
+| 2026-12-12 | [LoopDAS: Delta-Guided Activation Sparsity for Efficient Inference in Looped Language Models](<https://arxiv.org/abs/2612.15005>) | Recurrent depth |
+| 2026-12-12 | [Scaling Looped Language Models: Regularization and Efficiency in Depth](<https://arxiv.org/abs/2612.13385>) | Recurrent depth |
+| 2026-12-12 | [LoopViM: Looped Visual Memory Transformer](<https://arxiv.org/abs/2612.11715>) | Recurrent depth |
+| 2026-12-12 | [LoopMax: Aggressive Speculative Decoding for Looped Transformers](<https://arxiv.org/abs/2612.11533>) | Recurrent depth |
+| 2026-12-12 | [Structure-from-Motion by Looping a Feedforward Transformer](<https://arxiv.org/abs/2612.10865>) | Recurrent depth |
+| 2026-12-12 | [Mixture of Looped Modalities](<https://arxiv.org/abs/2611.41582>) | Recurrent depth |
+| 2026-12-12 | [Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals](<https://arxiv.org/abs/2611.31094>) | Recurrent depth |
+| 2026-12-12 | [Looped Transformers as Optimizers](<https://arxiv.org/abs/2609.37379>) | Recurrent depth |
 | 2026-11-30 | [LoopFill: Pipelined Multi-Token Speculative Decoding for Looped Transformers](<https://arxiv.org/abs/2611.19649>) | Recurrent depth |
-| 2026-11-26 | [LoopDVR: Looped Transformer for Efficient Dense Visual Recognition](<https://arxiv.org/abs/2611.32067>) | Recurrent depth |
-| 2026-11-24 | [NanoKV: High-Ratio KV Cache Compression for Autoregressive Video Generation](<https://arxiv.org/abs/2611.06377>) | Training and execution |
-| 2026-11-24 | [Hy-Nomas: Towards Free-form Interactive World Generation](<https://arxiv.org/abs/2610.36729>) | Temporal memory |
-| 2026-11-24 | [World-T3: Test-Time Training as Persistent Memory for Real-Time Video World Models](<https://arxiv.org/abs/2610.17434>) | Temporal memory |
-| 2026-11-24 | [Few-Step Generation via Data-Space Iteration](<https://arxiv.org/abs/2610.12102>) | Sample refinement |
-| 2026-11-24 | [Memory Forcing: Attendable Mid-Horizon History for Streaming Video Generation](<https://arxiv.org/abs/2610.11756>) | Temporal memory |
-| 2026-11-24 | [SolarWM: Open Data and Scalable Training for Long-Horizon Video World Models](<https://arxiv.org/abs/2609.02886>) | Training and execution |
-| 2026-11-24 | [Incantation: Natural Language as the Action Interface for Multi-Entity Video World Models](<https://arxiv.org/abs/2605.18601>) | Temporal memory |
-| 2026-11-24 | [AtlasVid: Efficient Ultra-High-Resolution Long Video Generation via Decoupled Global-Local Modeling](<https://arxiv.org/abs/2605.16649>) | Foundations and related models |
 
 [Browse the complete bibliography →](PAPERS.md)
 <!-- LOOP-BOT:RECENT:END -->
@@ -152,7 +152,7 @@ on foundations, training, and evaluation, including methods useful for compariso
 <!-- LOOP-BOT:CATALOG:START -->
 | Reading topic | Listed works |
 | :-- | --: |
-| [Recurrent depth](#catalog-recurrent-depth) | 92 |
+| [Recurrent depth](#catalog-recurrent-depth) | 101 |
 | [Latent feedback](#catalog-latent-feedback) | 25 |
 | [Sample refinement](#catalog-sample-refinement) | 45 |
 | [Temporal memory](#catalog-temporal-memory) | 99 |
@@ -160,10 +160,10 @@ on foundations, training, and evaluation, including methods useful for compariso
 | [Foundations and related models](#catalog-foundations-and-related-models) | 36 |
 | [Training and execution](#catalog-training-and-execution) | 114 |
 | [Evaluation and interpretability](#catalog-evaluation-and-interpretability) | 20 |
-| **Total** | **490** |
+| **Total** | **499** |
 
 <a id="catalog-recurrent-depth"></a>
-### Recurrent depth · 92 works
+### Recurrent depth · 101 works
 
 Shared blocks, adaptive depth, fixed points, and recurrent reasoning.
 
@@ -200,20 +200,26 @@ Shared blocks, adaptive depth, fixed points, and recurrent reasoning.
 - **2026** · [Loop the Loopies!](<https://arxiv.org/abs/2607.16051>)
 - **2026** · [Loop, Think, \\& Generalize: Implicit Reasoning in Recurrent-Depth Transformers](<https://arxiv.org/abs/2604.07822>)
 - **2026** · [Loopback Transformer: Towards a Unified View of Residual Looped Transformers](<https://arxiv.org/abs/2611.07226>)
+- **2026** · [LoopDAS: Delta-Guided Activation Sparsity for Efficient Inference in Looped Language Models](<https://arxiv.org/abs/2612.15005>)
 - **2026** · [LoopDVR: Looped Transformer for Efficient Dense Visual Recognition](<https://arxiv.org/abs/2611.32067>)
 - **2026** · [Looped Diffusion Language Models](<https://arxiv.org/abs/2605.26106>)
 - **2026** · [Looped Diffusion Transformer](<https://arxiv.org/abs/2609.40305>)
+- **2026** · [Looped Transformers as Optimizers](<https://arxiv.org/abs/2609.37379>)
 - **2026** · [LoopFill: Pipelined Multi-Token Speculative Decoding for Looped Transformers](<https://arxiv.org/abs/2611.19649>)
 - **2026** · [LoopFormer: Elastic-Depth Looped Transformers for Latent Reasoning via Shortcut Modulation](<https://arxiv.org/abs/2602.11451>)
 - **2026** · [Looping Back to Move Forward: Recursive Transformers for Efficient and Flexible Large Multimodal Models](<https://arxiv.org/abs/2602.09080>)
 - **2026** · [Looping Beyond Twice: A Scalable Recipe for Looped Mixture-of-Experts](<https://arxiv.org/abs/2610.01153>)
+- **2026** · [LoopMax: Aggressive Speculative Decoding for Looped Transformers](<https://arxiv.org/abs/2612.11533>)
 - **2026** · [LoopMoE: Unifying Iterative Computation with Mixture-of-Experts for Language Modeling](<https://arxiv.org/abs/2606.04438>)
 - **2026** · [LoopREG: Representation Supervision Enables Test-Time Recurrent Depth in Diffusion Transformers](<https://arxiv.org/abs/2610.17877>)
 - **2026** · [LoOPSD: On-Policy Self-Distillation with Looped Teachers](<https://arxiv.org/abs/2610.18162>)
 - **2026** · [LoopUS: Recasting Pretrained LLMs into Looped Latent Refinement Models](<https://arxiv.org/abs/2605.11011>)
+- **2026** · [LoopViM: Looped Visual Memory Transformer](<https://arxiv.org/abs/2612.11715>)
 - **2026** · [LoopViT: Scaling Visual ARC with Looped Transformers](<https://arxiv.org/abs/2602.02156>)
 - **2026** · [LoopVL: Recurrent Visual Intelligence](<https://arxiv.org/abs/2609.38426>)
 - **2026** · [LT2: Linear-Time Looped Transformers](<https://arxiv.org/abs/2605.20670>)
+- **2026** · [MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design](<https://arxiv.org/abs/2612.15467>)
+- **2026** · [Mixture of Looped Modalities](<https://arxiv.org/abs/2611.41582>)
 - **2026** · [One Step Forward and K Steps Back: Better Reasoning with Denoising Recursion Models](<https://arxiv.org/abs/2604.18839>)
 - **2026** · [Parcae: Scaling Laws For Stable Looped Language Models](<https://arxiv.org/abs/2604.12946>)
 - **2026** · [Probabilistic Tiny Recursive Model](<https://arxiv.org/abs/2605.19943>)
@@ -221,6 +227,7 @@ Shared blocks, adaptive depth, fixed points, and recurrent reasoning.
 - **2026** · [Recursive Scaling in Masked Diffusion Models](<https://arxiv.org/abs/2606.18022>)
 - **2026** · [Retrofitting Recurrent Vision-Language Models from Pretrained Backbones](<https://arxiv.org/abs/2610.22075>)
 - **2026** · [Scaling Laws for Looped Mixture of Experts](<https://arxiv.org/abs/2609.40316>)
+- **2026** · [Scaling Looped Language Models: Regularization and Efficiency in Depth](<https://arxiv.org/abs/2612.13385>)
 - **2026** · [Scaling to Tens of Thousands of Test-Time Iterations with Loop-Native Attention Residuals](<https://arxiv.org/abs/2610.11570>)
 - **2026** · [Simply Stabilizing the Loop via Fully Looped Transformer](<https://arxiv.org/abs/2605.18797>)
 - **2026** · [Skip a Layer or Loop It? Learning Program-of-Layers in LLMs](<https://arxiv.org/abs/2606.06574>)
@@ -231,10 +238,12 @@ Shared blocks, adaptive depth, fixed points, and recurrent reasoning.
 - **2026** · [SpiralFormer: Looped Transformers Can Learn Hierarchical Dependencies via Multi-Resolution Recursion](<https://arxiv.org/abs/2602.11698>)
 - **2026** · [Stability and Generalization in Looped Transformers](<https://arxiv.org/abs/2604.15259>)
 - **2026** · [Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping](<https://arxiv.org/abs/2606.29983>)
+- **2026** · [Structure-from-Motion by Looping a Feedforward Transformer](<https://arxiv.org/abs/2612.10865>)
 - **2026** · [Tiny Autoregressive Recursive Models](<https://arxiv.org/abs/2603.08082>)
 - **2026** · [Towards Looped Models Done Right. Part I: Topology, Input Injection, Recurrent-State Design](<https://huskydoge.github.io/husky-blog/posts/recursive_models/towards-looped-models-done-right/>)
 - **2026** · [Training-Free Looped Transformers](<https://arxiv.org/abs/2605.23872>)
 - **2026** · [Universal YOCO for Efficient Depth Scaling](<https://arxiv.org/abs/2604.01220>)
+- **2026** · [Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals](<https://arxiv.org/abs/2611.31094>)
 - **2026** · [What Makes Recurrence Effective in Looped Language Models?](<https://arxiv.org/abs/2609.36636>)
 - **2025** · [Encode, Think, Decode: Scaling test-time reasoning with recursive latent thoughts](<https://arxiv.org/abs/2510.07358>)
 - **2025** · [Hierarchical Reasoning Model](<https://arxiv.org/abs/2506.21734>)
