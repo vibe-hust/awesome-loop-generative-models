@@ -257,6 +257,23 @@
     "grouping": "survey-reading-context"
   },
   {
+    "id": "arxiv:2612.23492",
+    "title": "C-Looped-DiTs: Compressed Looped Diffusion Transformers for Efficient Text-to-Image Synthesis",
+    "authors": [
+      "Li, Shufan",
+      "Gokul, Akash",
+      "Kallidromitis, Konstantinos",
+      "Grover, Aditya"
+    ],
+    "year": 2026,
+    "published": "2026-12-15",
+    "url": "https://arxiv.org/abs/2612.23492",
+    "family": "Recurrent depth",
+    "curation": "automatic",
+    "screen": "metadata-model-screen",
+    "added_on": "2026-12-25"
+  },
+  {
     "id": "arxiv:2608.30692",
     "title": "Can Video World Models Track Unobserved World States?",
     "year": 2026,
@@ -537,6 +554,21 @@
     "grouping": "survey-reading-context"
   },
   {
+    "id": "arxiv:2612.17704",
+    "title": "Depth Without Composition: Why Pretrained Looped Language Models Fail Latent Two-Hop Reasoning",
+    "authors": [
+      "Chandradevan, Ramraj",
+      "Ghosh, Sayontan"
+    ],
+    "year": 2026,
+    "published": "2026-12-10",
+    "url": "https://arxiv.org/abs/2612.17704",
+    "family": "Recurrent depth",
+    "curation": "automatic",
+    "screen": "keyword-screen",
+    "added_on": "2026-12-25"
+  },
+  {
     "id": "arxiv:2608.09444",
     "title": "Depth-adaptive Inference of Looped Language Models via Continuous Depth Batching",
     "year": 2026,
@@ -652,6 +684,23 @@
     "curation": "survey-selected",
     "reading_group": "Training and execution",
     "grouping": "survey-reading-context"
+  },
+  {
+    "id": "arxiv:2612.25599",
+    "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+    "authors": [
+      "Zhu, Siqi",
+      "Jin, Zhanyang",
+      "Huang, Suozhi",
+      "You, Jiaxuan"
+    ],
+    "year": 2026,
+    "published": "2026-12-15",
+    "url": "https://arxiv.org/abs/2612.25599",
+    "family": "Recurrent depth",
+    "curation": "automatic",
+    "screen": "keyword-screen",
+    "added_on": "2026-12-25"
   },
   {
     "id": "arxiv:2611.03998",
@@ -2036,6 +2085,22 @@
     "grouping": "survey-reading-context"
   },
   {
+    "id": "arxiv:2612.24410",
+    "title": "Orthogonal Looped Transformer",
+    "authors": [
+      "Yu, Zijie",
+      "Long, Teng",
+      "Song, Yue"
+    ],
+    "year": 2026,
+    "published": "2026-12-15",
+    "url": "https://arxiv.org/abs/2612.24410",
+    "family": "Recurrent depth",
+    "curation": "automatic",
+    "screen": "keyword-screen",
+    "added_on": "2026-12-25"
+  },
+  {
     "id": "arxiv:2603.13215",
     "title": "Out of Sight, Out of Mind? Evaluating State Evolution in Video World Models",
     "year": 2026,
@@ -2254,6 +2319,29 @@
     "curation": "survey-selected",
     "reading_group": "Latent feedback",
     "grouping": "survey-reading-context"
+  },
+  {
+    "id": "arxiv:2612.03907",
+    "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+    "authors": [
+      "Feng, Wenjun",
+      "Shen, Yifei",
+      "Liu, Hao",
+      "Sun, Jinbo",
+      "Guan, Haoxiang",
+      "Liang, Guang",
+      "Cheng, Xiaoqian",
+      "Lin, Zhouchen",
+      "Shao, Bin",
+      "He, Jiyan"
+    ],
+    "year": 2026,
+    "published": "2026-12-02",
+    "url": "https://arxiv.org/abs/2612.03907",
+    "family": "Recurrent depth",
+    "curation": "automatic",
+    "screen": "keyword-screen",
+    "added_on": "2026-12-25"
   },
   {
     "id": "arxiv:2610.07591",
@@ -2777,6 +2865,22 @@
     "curation": "survey-selected",
     "reading_group": "Agent feedback",
     "grouping": "survey-reading-context"
+  },
+  {
+    "id": "arxiv:2612.20448",
+    "title": "The Cost of Pruning Looped Language Models",
+    "authors": [
+      "Nain, Aakash Kumar",
+      "Thakur, Ayush",
+      "Sharma, Anmol"
+    ],
+    "year": 2026,
+    "published": "2026-12-13",
+    "url": "https://arxiv.org/abs/2612.20448",
+    "family": "Recurrent depth",
+    "curation": "automatic",
+    "screen": "keyword-screen",
+    "added_on": "2026-12-25"
   },
   {
     "id": "arxiv:2604.21215",

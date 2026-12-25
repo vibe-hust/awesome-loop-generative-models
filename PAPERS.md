@@ -26,6 +26,7 @@ Research papers, model reports, and supporting references for looping in generat
 - [Beyond the Training Horizon: Mechanisms and Limits of Length Generalization in Looped Transformers](<https://arxiv.org/abs/2609.33144>) — Recurrent depth
 - [Bridging the Gap Between Latent and Explicit Reasoning with Looped Transformers](<https://arxiv.org/abs/2606.31779>) — Latent feedback
 - [BudgetPix: Compute-Adaptive Tokenization for Pixel-Space Image Diffusion](<https://arxiv.org/abs/2610.12307>) — Training and execution
+- [C-Looped-DiTs: Compressed Looped Diffusion Transformers for Efficient Text-to-Image Synthesis](<https://arxiv.org/abs/2612.23492>) — Recurrent depth
 - [Can Video World Models Track Unobserved World States?](<https://arxiv.org/abs/2608.30692>) — Evaluation and interpretability
 - [CART: Context-Anchored Recurrent Transformer -- A Parameter-Efficient Architecture with Learned Stability](<https://arxiv.org/abs/2606.01495>) — Recurrent depth
 - [Categorical Flow Maps](<https://arxiv.org/abs/2602.12233>) — Training and execution
@@ -54,6 +55,7 @@ Research papers, model reports, and supporting references for looping in generat
 - [Dense Supervision Is Not Enough: The Readout Blind Spot in Looped Language Models](<https://arxiv.org/abs/2606.24898>) — Recurrent depth
 - [Depth Memory](<https://arxiv.org/abs/2610.18809>) — Recurrent depth
 - [Depth through recurrence: Looped transformers for flow-matching TTS](<https://arxiv.org/abs/2609.29768>) — Recurrent depth
+- [Depth Without Composition: Why Pretrained Looped Language Models Fail Latent Two-Hop Reasoning](<https://arxiv.org/abs/2612.17704>) — Recurrent depth
 - [Depth-adaptive Inference of Looped Language Models via Continuous Depth Batching](<https://arxiv.org/abs/2608.09444>) — Training and execution
 - [Depth-Recurrent Attention Mixtures: Giving Latent Reasoning the Attention it Deserves](<https://arxiv.org/abs/2601.21582>) — Recurrent depth
 - [DepthBench: Measuring How Residual Connections Enable More Computational Depth](<https://arxiv.org/abs/2609.32534>) — Evaluation and interpretability
@@ -64,6 +66,7 @@ Research papers, model reports, and supporting references for looping in generat
 - [Distribution Matching Distillation for Continuous Diffusion Language Models](<https://arxiv.org/abs/2609.40235>) — Training and execution
 - [Divide and Conquer: Decoupled Representation Alignment for Multimodal World Models](<https://arxiv.org/abs/2605.01896>) — Training and execution
 - [DLoop: Looped Speculative Decoding](<https://arxiv.org/abs/2610.07659>) — Training and execution
+- [Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models](<https://arxiv.org/abs/2612.25599>) — Recurrent depth
 - [Dory1.0-4B: A Looped Normalized-GPT](<https://arxiv.org/abs/2611.03998>) — Training and execution
 - [DSA: Dynamic Step Allocation for Fast Autoregressive Video Generation](<https://arxiv.org/abs/2606.04432>) — Training and execution
 - [Dynamic Compression in Recurrent Networks](<https://arxiv.org/abs/2608.17896>) — Temporal memory
@@ -185,6 +188,7 @@ Research papers, model reports, and supporting references for looping in generat
 - [One Step Forward and K Steps Back: Better Reasoning with Denoising Recursion Models](<https://arxiv.org/abs/2604.18839>) — Recurrent depth
 - [One-Forcing: Towards Stable One-Step Autoregressive Video Generation](<https://arxiv.org/abs/2605.23458>) — Training and execution
 - [OPSD-V: On-Policy Self-Distillation for Post-Training Few-Step Autoregressive Video Generators](<https://arxiv.org/abs/2607.08766>) — Training and execution
+- [Orthogonal Looped Transformer](<https://arxiv.org/abs/2612.24410>) — Recurrent depth
 - [Out of Sight, Out of Mind? Evaluating State Evolution in Video World Models](<https://arxiv.org/abs/2603.13215>) — Evaluation and interpretability
 - [PackCache: A Training-Free Acceleration Method for Unified Autoregressive Video Generation via Compact KV-Cache](<https://arxiv.org/abs/2601.04359>) — Training and execution
 - [PackForcing: Short Video Training Suffices for Long Video Sampling and Long Context Inference](<https://arxiv.org/abs/2603.25730>) — Training and execution
@@ -207,6 +211,7 @@ Research papers, model reports, and supporting references for looping in generat
 - [Reasoning on the Simplex: Geometric Fixed-Point Models](<https://arxiv.org/abs/2609.33540>) — Sample refinement
 - [Reasoning with Latent Tokens in Diffusion Language Models](<https://arxiv.org/abs/2602.03769>) — Latent feedback
 - [Recirculation](<https://arxiv.org/abs/2608.17981>) — Latent feedback
+- [Recurloop Transformer: Superposition Across Depth and Tokens](<https://arxiv.org/abs/2612.03907>) — Recurrent depth
 - [Recurrent Looped Transformer](<https://arxiv.org/abs/2610.07591>) — Latent feedback
 - [Recursive Flow Matching](<https://arxiv.org/abs/2605.26535>) — Training and execution
 - [Recursive Inference Machines for Neural Reasoning](<https://arxiv.org/abs/2603.05234>) — Recurrent depth
@@ -254,6 +259,7 @@ Research papers, model reports, and supporting references for looping in generat
 - [Switching Linear Attention](<https://arxiv.org/abs/2609.39034>) — Temporal memory
 - [Teaching Video Generators to Remember: Eliciting Dynamic Memory for Out-of-Sight State Evolution](<https://arxiv.org/abs/2605.25333>) — Training and execution
 - [Temporal Backtracking Search for Test-time Generative Video Reasoning](<https://arxiv.org/abs/2606.13861>) — Agent feedback
+- [The Cost of Pruning Looped Language Models](<https://arxiv.org/abs/2612.20448>) — Recurrent depth
 - [The Recurrent Transformer: Greater Effective Depth and Efficient Decoding](<https://arxiv.org/abs/2604.21215>) — Latent feedback
 - [The Surprising Effectiveness of Shared Memory in Looped Transformers](<https://arxiv.org/abs/2610.02383>) — Training and execution
 - [The Topological Trouble With Transformers](<https://arxiv.org/abs/2604.17121>) — Temporal memory

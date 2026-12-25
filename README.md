@@ -18,11 +18,11 @@
 
 <!-- LOOP-BOT:STATS:START -->
 <p align="center">
-  <img alt="listed works: 499" src="https://img.shields.io/badge/listed%20works-499-157f79?style=flat-square">
+  <img alt="listed works: 505" src="https://img.shields.io/badge/listed%20works-505-157f79?style=flat-square">
   <img alt="feedback families: 5" src="https://img.shields.io/badge/feedback%20families-5-6557a8?style=flat-square">
 </p>
 
-**499 research papers, model reports, and supporting references**, organized around five feedback families and related topics.
+**505 research papers, model reports, and supporting references**, organized around five feedback families and related topics.
 <!-- LOOP-BOT:STATS:END -->
 
 ## Why loops?
@@ -116,16 +116,16 @@ years appear in the full reading list.
 <!-- LOOP-BOT:RECENT:START -->
 | Added | Paper | Reading topic |
 | :-- | :-- | :-- |
+| 2026-12-25 | [Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models](<https://arxiv.org/abs/2612.25599>) | Recurrent depth |
+| 2026-12-25 | [Orthogonal Looped Transformer](<https://arxiv.org/abs/2612.24410>) | Recurrent depth |
+| 2026-12-25 | [C-Looped-DiTs: Compressed Looped Diffusion Transformers for Efficient Text-to-Image Synthesis](<https://arxiv.org/abs/2612.23492>) | Recurrent depth |
+| 2026-12-25 | [The Cost of Pruning Looped Language Models](<https://arxiv.org/abs/2612.20448>) | Recurrent depth |
+| 2026-12-25 | [Depth Without Composition: Why Pretrained Looped Language Models Fail Latent Two-Hop Reasoning](<https://arxiv.org/abs/2612.17704>) | Recurrent depth |
+| 2026-12-25 | [Recurloop Transformer: Superposition Across Depth and Tokens](<https://arxiv.org/abs/2612.03907>) | Recurrent depth |
 | 2026-12-12 | [MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design](<https://arxiv.org/abs/2612.15467>) | Recurrent depth |
 | 2026-12-12 | [LoopDAS: Delta-Guided Activation Sparsity for Efficient Inference in Looped Language Models](<https://arxiv.org/abs/2612.15005>) | Recurrent depth |
 | 2026-12-12 | [Scaling Looped Language Models: Regularization and Efficiency in Depth](<https://arxiv.org/abs/2612.13385>) | Recurrent depth |
 | 2026-12-12 | [LoopViM: Looped Visual Memory Transformer](<https://arxiv.org/abs/2612.11715>) | Recurrent depth |
-| 2026-12-12 | [LoopMax: Aggressive Speculative Decoding for Looped Transformers](<https://arxiv.org/abs/2612.11533>) | Recurrent depth |
-| 2026-12-12 | [Structure-from-Motion by Looping a Feedforward Transformer](<https://arxiv.org/abs/2612.10865>) | Recurrent depth |
-| 2026-12-12 | [Mixture of Looped Modalities](<https://arxiv.org/abs/2611.41582>) | Recurrent depth |
-| 2026-12-12 | [Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals](<https://arxiv.org/abs/2611.31094>) | Recurrent depth |
-| 2026-12-12 | [Looped Transformers as Optimizers](<https://arxiv.org/abs/2609.37379>) | Recurrent depth |
-| 2026-11-30 | [LoopFill: Pipelined Multi-Token Speculative Decoding for Looped Transformers](<https://arxiv.org/abs/2611.19649>) | Recurrent depth |
 
 [Browse the complete bibliography →](PAPERS.md)
 <!-- LOOP-BOT:RECENT:END -->
@@ -152,7 +152,7 @@ on foundations, training, and evaluation, including methods useful for compariso
 <!-- LOOP-BOT:CATALOG:START -->
 | Reading topic | Listed works |
 | :-- | --: |
-| [Recurrent depth](#catalog-recurrent-depth) | 101 |
+| [Recurrent depth](#catalog-recurrent-depth) | 107 |
 | [Latent feedback](#catalog-latent-feedback) | 25 |
 | [Sample refinement](#catalog-sample-refinement) | 45 |
 | [Temporal memory](#catalog-temporal-memory) | 99 |
@@ -160,10 +160,10 @@ on foundations, training, and evaluation, including methods useful for compariso
 | [Foundations and related models](#catalog-foundations-and-related-models) | 36 |
 | [Training and execution](#catalog-training-and-execution) | 114 |
 | [Evaluation and interpretability](#catalog-evaluation-and-interpretability) | 20 |
-| **Total** | **499** |
+| **Total** | **505** |
 
 <a id="catalog-recurrent-depth"></a>
-### Recurrent depth · 101 works
+### Recurrent depth · 107 works
 
 Shared blocks, adaptive depth, fixed points, and recurrent reasoning.
 
@@ -171,6 +171,7 @@ Shared blocks, adaptive depth, fixed points, and recurrent reasoning.
 - **2026** · [Are Your Reasoning Models Reasoning or Guessing? A Mechanistic Analysis of Hierarchical Reasoning Models](<https://arxiv.org/abs/2601.10679>)
 - **2026** · [ARLoop: Fully-Open Pre-trained Looped Transformers with Attention Residuals](<https://arxiv.org/abs/2611.05234>)
 - **2026** · [Beyond the Training Horizon: Mechanisms and Limits of Length Generalization in Looped Transformers](<https://arxiv.org/abs/2609.33144>)
+- **2026** · [C-Looped-DiTs: Compressed Looped Diffusion Transformers for Efficient Text-to-Image Synthesis](<https://arxiv.org/abs/2612.23492>)
 - **2026** · [CART: Context-Anchored Recurrent Transformer -- A Parameter-Efficient Architecture with Learned Stability](<https://arxiv.org/abs/2606.01495>)
 - **2026** · [CHERRY: Compressed Hierarchical Experts with Recurrent Representational Yield](<https://arxiv.org/abs/2606.31796>)
 - **2026** · [Classical Energies Learn to Reason 1,000x Faster than Looped Models](<https://arxiv.org/abs/2611.17309>)
@@ -179,8 +180,10 @@ Shared blocks, adaptive depth, fixed points, and recurrent reasoning.
 - **2026** · [Dense Supervision Is Not Enough: The Readout Blind Spot in Looped Language Models](<https://arxiv.org/abs/2606.24898>)
 - **2026** · [Depth Memory](<https://arxiv.org/abs/2610.18809>)
 - **2026** · [Depth through recurrence: Looped transformers for flow-matching TTS](<https://arxiv.org/abs/2609.29768>)
+- **2026** · [Depth Without Composition: Why Pretrained Looped Language Models Fail Latent Two-Hop Reasoning](<https://arxiv.org/abs/2612.17704>)
 - **2026** · [Depth-Recurrent Attention Mixtures: Giving Latent Reasoning the Attention it Deserves](<https://arxiv.org/abs/2601.21582>)
 - **2026** · [DiscoLoop: Looping Discrete Embeddings and Continuous Hidden States for Multi-hop Reasoning](<https://arxiv.org/abs/2607.00341>)
+- **2026** · [Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models](<https://arxiv.org/abs/2612.25599>)
 - **2026** · [ELT: Elastic Looped Transformers for Visual Generation](<https://arxiv.org/abs/2604.09168>)
 - **2026** · [Energy-Based Reasoners: Your Recurrent Reasoner Should Be an Energy-Based Model](<https://arxiv.org/abs/2611.08977>)
 - **2026** · [Equilibrium Reasoners: Learning Attractors Enables Scalable Reasoning](<https://arxiv.org/abs/2605.21488>)
@@ -221,8 +224,10 @@ Shared blocks, adaptive depth, fixed points, and recurrent reasoning.
 - **2026** · [MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design](<https://arxiv.org/abs/2612.15467>)
 - **2026** · [Mixture of Looped Modalities](<https://arxiv.org/abs/2611.41582>)
 - **2026** · [One Step Forward and K Steps Back: Better Reasoning with Denoising Recursion Models](<https://arxiv.org/abs/2604.18839>)
+- **2026** · [Orthogonal Looped Transformer](<https://arxiv.org/abs/2612.24410>)
 - **2026** · [Parcae: Scaling Laws For Stable Looped Language Models](<https://arxiv.org/abs/2604.12946>)
 - **2026** · [Probabilistic Tiny Recursive Model](<https://arxiv.org/abs/2605.19943>)
+- **2026** · [Recurloop Transformer: Superposition Across Depth and Tokens](<https://arxiv.org/abs/2612.03907>)
 - **2026** · [Recursive Inference Machines for Neural Reasoning](<https://arxiv.org/abs/2603.05234>)
 - **2026** · [Recursive Scaling in Masked Diffusion Models](<https://arxiv.org/abs/2606.18022>)
 - **2026** · [Retrofitting Recurrent Vision-Language Models from Pretrained Backbones](<https://arxiv.org/abs/2610.22075>)
@@ -239,6 +244,7 @@ Shared blocks, adaptive depth, fixed points, and recurrent reasoning.
 - **2026** · [Stability and Generalization in Looped Transformers](<https://arxiv.org/abs/2604.15259>)
 - **2026** · [Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping](<https://arxiv.org/abs/2606.29983>)
 - **2026** · [Structure-from-Motion by Looping a Feedforward Transformer](<https://arxiv.org/abs/2612.10865>)
+- **2026** · [The Cost of Pruning Looped Language Models](<https://arxiv.org/abs/2612.20448>)
 - **2026** · [Tiny Autoregressive Recursive Models](<https://arxiv.org/abs/2603.08082>)
 - **2026** · [Towards Looped Models Done Right. Part I: Topology, Input Injection, Recurrent-State Design](<https://huskydoge.github.io/husky-blog/posts/recursive_models/towards-looped-models-done-right/>)
 - **2026** · [Training-Free Looped Transformers](<https://arxiv.org/abs/2605.23872>)
