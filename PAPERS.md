@@ -196,6 +196,7 @@ Research papers, model reports, and supporting references for looping in generat
 - [Parcae: Scaling Laws For Stable Looped Language Models](<https://arxiv.org/abs/2604.12946>) — Recurrent depth
 - [Past- and Future-Informed KV Cache Policy with Salience Estimation in Autoregressive Video Diffusion](<https://arxiv.org/abs/2601.21896>) — Training and execution
 - [PAWBench: How Far Are We from Probabilistically Aligned World Modeling?](<https://arxiv.org/abs/2608.27345>) — Evaluation and interpretability
+- [Polyphase Looped Language Models](<https://arxiv.org/abs/2612.39608>) — Recurrent depth
 - [PonderLM-3: Adaptive Token-Wise Pondering with Differentiable Masking](<https://arxiv.org/abs/2603.02023>) — Latent feedback
 - [Pooling Representation Autoencoders for Efficient Diffusion](<https://arxiv.org/abs/2610.09242>) — Temporal memory
 - [Posterior Refinement: Fast Language Generation via Any-Order Flow Maps](<https://arxiv.org/abs/2606.24773>) — Training and execution

@@ -2171,6 +2171,25 @@
     "grouping": "survey-reading-context"
   },
   {
+    "id": "arxiv:2612.39608",
+    "title": "Polyphase Looped Language Models",
+    "authors": [
+      "Wang, Zekun",
+      "Geng, Shijie",
+      "Chen, Huiyuan",
+      "Sun, Chuanneng",
+      "Wang, Zekai",
+      "Ge, Yingqiang"
+    ],
+    "year": 2026,
+    "published": "2026-12-23",
+    "url": "https://arxiv.org/abs/2612.39608",
+    "family": "Recurrent depth",
+    "curation": "automatic",
+    "screen": "keyword-screen",
+    "added_on": "2026-12-25"
+  },
+  {
     "id": "arxiv:2603.02023",
     "title": "PonderLM-3: Adaptive Token-Wise Pondering with Differentiable Masking",
     "year": 2026,

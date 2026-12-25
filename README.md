@@ -18,11 +18,11 @@
 
 <!-- LOOP-BOT:STATS:START -->
 <p align="center">
-  <img alt="listed works: 505" src="https://img.shields.io/badge/listed%20works-505-157f79?style=flat-square">
+  <img alt="listed works: 506" src="https://img.shields.io/badge/listed%20works-506-157f79?style=flat-square">
   <img alt="feedback families: 5" src="https://img.shields.io/badge/feedback%20families-5-6557a8?style=flat-square">
 </p>
 
-**505 research papers, model reports, and supporting references**, organized around five feedback families and related topics.
+**506 research papers, model reports, and supporting references**, organized around five feedback families and related topics.
 <!-- LOOP-BOT:STATS:END -->
 
 ## Why loops?
@@ -116,6 +116,7 @@ years appear in the full reading list.
 <!-- LOOP-BOT:RECENT:START -->
 | Added | Paper | Reading topic |
 | :-- | :-- | :-- |
+| 2026-12-25 | [Polyphase Looped Language Models](<https://arxiv.org/abs/2612.39608>) | Recurrent depth |
 | 2026-12-25 | [Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models](<https://arxiv.org/abs/2612.25599>) | Recurrent depth |
 | 2026-12-25 | [Orthogonal Looped Transformer](<https://arxiv.org/abs/2612.24410>) | Recurrent depth |
 | 2026-12-25 | [C-Looped-DiTs: Compressed Looped Diffusion Transformers for Efficient Text-to-Image Synthesis](<https://arxiv.org/abs/2612.23492>) | Recurrent depth |
@@ -125,7 +126,6 @@ years appear in the full reading list.
 | 2026-12-12 | [MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design](<https://arxiv.org/abs/2612.15467>) | Recurrent depth |
 | 2026-12-12 | [LoopDAS: Delta-Guided Activation Sparsity for Efficient Inference in Looped Language Models](<https://arxiv.org/abs/2612.15005>) | Recurrent depth |
 | 2026-12-12 | [Scaling Looped Language Models: Regularization and Efficiency in Depth](<https://arxiv.org/abs/2612.13385>) | Recurrent depth |
-| 2026-12-12 | [LoopViM: Looped Visual Memory Transformer](<https://arxiv.org/abs/2612.11715>) | Recurrent depth |
 
 [Browse the complete bibliography →](PAPERS.md)
 <!-- LOOP-BOT:RECENT:END -->
@@ -152,7 +152,7 @@ on foundations, training, and evaluation, including methods useful for compariso
 <!-- LOOP-BOT:CATALOG:START -->
 | Reading topic | Listed works |
 | :-- | --: |
-| [Recurrent depth](#catalog-recurrent-depth) | 107 |
+| [Recurrent depth](#catalog-recurrent-depth) | 108 |
 | [Latent feedback](#catalog-latent-feedback) | 25 |
 | [Sample refinement](#catalog-sample-refinement) | 45 |
 | [Temporal memory](#catalog-temporal-memory) | 99 |
@@ -160,10 +160,10 @@ on foundations, training, and evaluation, including methods useful for compariso
 | [Foundations and related models](#catalog-foundations-and-related-models) | 36 |
 | [Training and execution](#catalog-training-and-execution) | 114 |
 | [Evaluation and interpretability](#catalog-evaluation-and-interpretability) | 20 |
-| **Total** | **505** |
+| **Total** | **506** |
 
 <a id="catalog-recurrent-depth"></a>
-### Recurrent depth · 107 works
+### Recurrent depth · 108 works
 
 Shared blocks, adaptive depth, fixed points, and recurrent reasoning.
 
@@ -226,6 +226,7 @@ Shared blocks, adaptive depth, fixed points, and recurrent reasoning.
 - **2026** · [One Step Forward and K Steps Back: Better Reasoning with Denoising Recursion Models](<https://arxiv.org/abs/2604.18839>)
 - **2026** · [Orthogonal Looped Transformer](<https://arxiv.org/abs/2612.24410>)
 - **2026** · [Parcae: Scaling Laws For Stable Looped Language Models](<https://arxiv.org/abs/2604.12946>)
+- **2026** · [Polyphase Looped Language Models](<https://arxiv.org/abs/2612.39608>)
 - **2026** · [Probabilistic Tiny Recursive Model](<https://arxiv.org/abs/2605.19943>)
 - **2026** · [Recurloop Transformer: Superposition Across Depth and Tokens](<https://arxiv.org/abs/2612.03907>)
 - **2026** · [Recursive Inference Machines for Neural Reasoning](<https://arxiv.org/abs/2603.05234>)
